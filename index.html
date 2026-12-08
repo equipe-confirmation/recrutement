@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>توظيف – Confirmation & Suivi des commandes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="hero"><h1>نوظّفو فريق Confirmation & Suivi des commandes</h1>
+<p>خدمة عن بعد من دارك. عمّر الاستمارة وسجّل اختبارك الصوتي، يأخذ منك حوالي 10 دقائق.</p></header>
+<main class="card" id="app">
+<div class="top"><span id="stepName"></span><b id="pct">0%</b></div>
+<div class="bar"><div id="fill"></div></div>
+<form id="f" novalidate autocomplete="off">
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div id="steps">
+<section class="step" id="voiceStep" hidden data-title="الاختبار الصوتي · Test vocal">
+<h2>الاختبار الصوتي · Test vocal</h2>
+<div class="scn"><b>السيناريو:</b> تتصلين بزبونة لتأكيد طلبيتها.
+<dl><dt>الزبونة</dt><dd>سارة بن علي</dd><dt>المتجر</dt><dd>Boutique Élégance</dd><dt>المنتج</dt><dd>Robe Élégante</dd>
+<dt>سعر المنتج</dt><dd>3,500 DA</dd><dt>التوصيل</dt><dd>500 DA</dd><dt>الإجمالي</dt><dd>4,000 DA</dd>
+<dt>العنوان</dt><dd>ولاية تلمسان · بلدية منصورة · حي 500 مسكن، قرب البلدية</dd></dl></div>
+<p class="hint">في تسجيلك: سلّمي على الزبونة بأدب · عرّفي بالمتجر · اذكري اسمها · اذكري المنتج وسعره وسعر التوصيل والسعر الإجمالي · أكّدي الولاية والبلدية والعنوان · اطلبي تأكيد الطلبية بشكل احترافي.</p>
+<div class="rec"><button type="button" id="recStart" class="btn">🎙️ Commencer l'enregistrement</button>
+<button type="button" id="recStop" class="btn red" hidden>⏹ Arrêter</button><span id="timer"></span></div>
+<audio id="player" controls hidden></audio>
+<button type="button" id="recAgain" class="btn ghost" hidden>🔁 إعادة التسجيل</button>
+<small class="m" id="recMsg"></small>
+<label class="consent"><input type="checkbox" id="consent"><span>أوافق على إرسال معلوماتي الشخصية وتسجيل صوتي الخاص بي لغرض دراسة طلبي للتوظيف في مجال تأكيد ومتابعة الطلبيات</span></label>
+<small class="m" id="consentMsg"></small>
+</section></div>
+<div id="err" class="err" role="alert"></div>
+<div class="nav"><button type="button" id="prev" class="btn ghost">السابق</button><button type="button" id="next" class="btn">التالي</button></div>
+</form></main>
+<section class="card done" id="done" hidden>
+<div class="ok">✓</div><h2>تم استلام استمارتك بنجاح</h2>
+<p class="notice">لم يتم التواصل معك خلال 24 ساعة، شكراً على تفهّمك</p></section>
+<script src="config.js"></script><script src="app.js"></script></body></html>
